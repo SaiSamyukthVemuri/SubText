@@ -1,0 +1,21 @@
+# Subtext
+
+## Overview
+Subtext is an AI-powered SEC filing intelligence platform. It analyzes 10-Ks, 10-Qs, 8-Ks, and Form 4s from EDGAR using forensic AI analysis grounded in XBRL structured data.
+
+## Key Features
+- Filing Health Score: A 0-100 forensic signal combining risk language density, insider activity, financial trajectory, disclosure quality, and language drift.
+- Insider Cluster Detection: Identifies coordinated insider selling patterns.
+- Filing Diff Engine: AI-enhanced side-by-side filing comparison showing what changed and what it means.
+- Price Impact Correlation: Maps filing events to stock price movements.
+- Filing Q&A: Ask plain English questions about any filing with sourced, cited answers.
+- Smart Alerts & Weekly Digest: Watchlist monitoring with weekly summaries.
+
+## Data Sources
+Financial figures are sourced from audited XBRL data via structured APIs. AI is used for qualitative analysis only. Zero hallucinated numbers.
+
+## Pricing
+- Free: 3 reports/month
+- Pro: $29/month
+- Analyst: $99/month
+- Fund: $499/month
